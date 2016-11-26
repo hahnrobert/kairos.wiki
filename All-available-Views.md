@@ -79,7 +79,7 @@ void SetPadding(int,int,int,int) | Set the View's padding (top, right, bottom, l
 void SetPadding(int,int) | Set the View's padding (horizontal, vertical).
 void SetMargin(int,int,int,int) | Set the View's margin (top, right, bottom, left).
 void SetMargin(int,int) | Set the View's margin (horizontal, vertical).
-void OnProcessAttribute(string,string,ViewAttributes) | Invoked to handle unhandled custom XML attributes when the View is inflated. This is used to support custom XML attributes for custom Views. Override and call base implementation to handle attributes yourself.
+void OnProcessAttribute(string, string, ViewAttributes) | Invoked to handle unhandled custom XML attributes when the View is inflated. This is used to support custom XML attributes for custom Views. Override and call base implementation to handle attributes yourself.
 
 <br/>
 ### Handler
